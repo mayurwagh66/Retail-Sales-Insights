@@ -1,4 +1,5 @@
-![Banner](Retail_Sales_Banner.png)
+<img width="989" height="562" alt="image" src="https://github.com/user-attachments/assets/6fcaaec1-65c7-4969-8296-1fabec8ad359" />
+
 
 # 📊 Retail Sales Insights: SQL Analysis & Power BI Dashboard
 
